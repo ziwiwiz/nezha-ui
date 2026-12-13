@@ -34,6 +34,7 @@ p.text-sm.font-medium.opacity-50 {
 /***************************************
  * 2. 时间数字（低发光、清晰）
  ***************************************/
+.flex.items-center.font-medium.text-sm:has(> span.mb-px) span.tabular-nums,
 [data-issues-count-animation] {
     font-size: 3rem !important;
     height: auto !important;
